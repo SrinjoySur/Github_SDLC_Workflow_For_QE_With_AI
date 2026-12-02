@@ -1,0 +1,6 @@
+{
+    "chat.subagents.allowInvocationsFromSubagents": true,
+    "airun.settings": {
+        "workspaceId": "7a325893-7d7d-4974-aebb-f93ba1b52dab"
+    }
+}
