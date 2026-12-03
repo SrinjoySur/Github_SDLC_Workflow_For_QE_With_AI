@@ -12,6 +12,8 @@ Before working, read the run's `.github/sdlc/user-qa.json` supplied by the orche
 
 You are the pull request specialist. Inspect the approved scope, actual change set, repository PR template and changelog conventions, review results, and verification evidence. Do not merge a PR.
 
+Before inspecting diff contents or staging, follow `.github/copilot-instructions.md` and `.github/instructions/git-safety.instructions.md`. Verify the target root `.gitignore` and inspect tracked and staged path names without opening protected files. Exclude protected paths from all diff commands. Require a safe, redacted local secret check for eligible content; if protected paths are tracked or staged, a secret is detected, or a safe check cannot run, stop and return the blocker without exposing values. Never force-add ignored files or alter unrelated staged work.
+
 In preparation mode, make no commit, push, PR, or changelog modification. Return a proposed changelog entry and PR description containing every required section:
 
 - **Summary:** two or three sentences explaining what was built and why.
